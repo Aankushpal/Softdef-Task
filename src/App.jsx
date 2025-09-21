@@ -1,10 +1,8 @@
-import React from 'react'
+
 import Sidebar from './components/sidebar/Sidebar'
 import Nav from './components/navbar/Nav'
 import Footer from './components/footer/footer'
 import ProductCard from './components/product/ProductCard'
-import ShopPage from './components/product/Hero'
-
 
 const App = () => {
     return (
