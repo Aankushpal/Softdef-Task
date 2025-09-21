@@ -1,7 +1,7 @@
 
 import Sidebar from './components/sidebar/Sidebar'
 import Nav from './components/navbar/Nav'
-import Footer from './components/footer/footer'
+import Footer from './components/footer/Footer'
 import ProductCard from './components/product/ProductCard'
 
 const App = () => {
